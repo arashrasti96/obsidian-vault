@@ -1,1 +1,1 @@
-- one idea is to use the Gyro and Acc of the phone.
+- one idea is to use the Gyro and Acc of the phone. 
